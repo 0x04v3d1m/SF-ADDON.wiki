@@ -1,1 +1,3 @@
-Welcome to the SF-ADDON wiki!
+## Добро пожаловать в SF-Addon Wiki.
+***
+Выберите нужную вкладку слева.
